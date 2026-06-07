@@ -1,0 +1,367 @@
+.login-container {
+  width: calc(100% - 2rem);
+  max-width: 400px;
+  margin: 1rem;
+  padding: 1.5rem;
+  background-color: var(--bg-secondary);
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  position: relative;
+  min-height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.welcome-text {
+  font-size: 32px;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 24px;
+  color: var(--text-color);
+}
+
+.login-form {
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  color: var(--text-color);
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.email-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: var(--bg-primary);
+  color: var(--text-color);
+  margin-bottom: 16px;
+}
+
+.email-input:focus {
+  outline: none;
+  border-color: var(--link-color);
+  box-shadow: 0 0 0 2px rgba(var(--link-color-rgb), 0.2);
+}
+
+.continue-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--link-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.continue-btn:hover {
+  background-color: var(--link-hover);
+  transform: translateY(-1px);
+}
+
+.signup-link {
+  text-align: center;
+  margin-bottom: 24px;
+  color: var(--text-color);
+}
+
+.signup-link a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+.signup-link a:hover {
+  color: var(--link-hover);
+}
+
+.divider {
+  text-align: center;
+  margin: 24px 0;
+  position: relative;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 45%;
+  height: 1px;
+  background-color: var(--border-color);
+}
+
+.divider::before {
+  left: 0;
+}
+
+.divider::after {
+  right: 0;
+}
+
+.divider span {
+  background-color: var(--bg-secondary);
+  padding: 0 10px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.social-logins {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: transparent;
+  color: var(--text-color);
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s;
+  width: 100%;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+.social-btn:hover {
+  transform: translateY(-1px);
+}
+
+.social-btn img {
+  width: 24px;
+  height: 24px;
+}
+
+/* Brand-specific colors */
+.google-btn img {
+  filter: none;
+}
+
+.microsoft-btn img {
+  filter: none;
+}
+
+.apple-btn img {
+  filter: brightness(0) invert(1);
+}
+
+.phone-btn img {
+  filter: none;
+}
+
+/* Light theme adjustments */
+:root[data-theme="light"] .social-btn {
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+:root[data-theme="light"] .apple-btn img {
+  filter: brightness(0);
+}
+
+:root[data-theme="light"] .social-btn:hover {
+  border-color: var(--border-color);
+}
+
+/* Brand-specific hover effects */
+.google-btn:hover {
+  background-color: rgba(66, 133, 244, 0.1); /* Google blue */
+}
+
+.microsoft-btn:hover {
+  background-color: rgba(0, 120, 212, 0.1); /* Microsoft blue */
+}
+
+.apple-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1); /* Apple black */
+}
+
+.phone-btn:hover {
+  background-color: rgba(66, 133, 244, 0.1); /* Google blue */
+}
+
+.login-footer {
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.login-footer a {
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.login-footer a:hover {
+  color: var(--text-color);
+}
+
+.login-footer .separator {
+  margin: 0 8px;
+  color: var(--text-secondary);
+}
+
+/* Light theme specific styles */
+:root[data-theme="light"] .login-container {
+  box-shadow: 0 2px 4px var(--shadow);
+}
+
+/* Responsive Styles */
+
+/* Small phones (up to 380px) */
+@media screen and (max-width: 380px) {
+  .login-container {
+    width: calc(100% - 1rem);
+    margin: 0.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 1rem;
+  }
+
+  .welcome-text {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+
+  .social-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .social-btn img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .login-footer {
+    font-size: 12px;
+    margin-bottom: 1rem;
+  }
+}
+
+/* Regular phones (381px - 480px) */
+@media screen and (min-width: 381px) and (max-width: 480px) {
+  .welcome-text {
+    font-size: 24px;
+  }
+
+  .social-btn {
+    padding: 12px;
+  }
+}
+
+/* Tablets (481px - 768px) */
+@media screen and (min-width: 481px) {
+  .login-container {
+    width: 400px;
+    max-width: 400px;
+    margin: 2rem auto;
+  }
+
+  .welcome-text {
+    font-size: 28px;
+  }
+
+  .social-logins {
+    gap: 12px;
+  }
+}
+
+/* Small laptops and tablets in landscape (769px - 1024px) */
+@media screen and (min-width: 769px) {
+  .login-container {
+    width: 400px;
+    max-width: 400px;
+    margin: 4rem auto;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+
+  .welcome-text {
+    font-size: 30px;
+  }
+
+  .social-logins {
+    gap: 14px;
+  }
+}
+
+/* Desktops and larger screens (1025px and above) */
+@media screen and (min-width: 1025px) {
+  .login-container {
+    max-width: 400px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+
+  .welcome-text {
+    font-size: 32px;
+  }
+}
+
+/* Ensure smooth transitions */
+.login-container,
+.welcome-text,
+.social-btn,
+.email-input,
+.continue-btn {
+  transition: all 0.3s ease-in-out;
+}
+
+/* High contrast mode and accessibility */
+@media (prefers-contrast: high) {
+  .login-container {
+    border-width: 2px;
+  }
+  
+  .social-btn,
+  .email-input {
+    border-width: 2px;
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .login-container,
+  .welcome-text,
+  .social-btn,
+  .email-input,
+  .continue-btn {
+    transition: none;
+  }
+}
+
+/* Ensure the container is scrollable if content is too tall */
+@media screen and (max-height: 700px) {
+  .login-container {
+    margin: 1rem auto;
+    max-height: calc(100vh - 2rem);
+    overflow-y: auto;
+  }
+}
+
+/* Dark theme adjustments */
+:root[data-theme="dark"] .login-container {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2), 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+}
+

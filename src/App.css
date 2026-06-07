@@ -1,0 +1,33 @@
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app {
+  height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-color);
+  position: relative;
+  overflow: hidden;
+}
+
+.app.sidebar-open {
+  margin-left: 250px;
+}
+
+.content {
+  padding-top: 3.5rem;
+  transition: margin-left 0.3s ease-in-out;
+}
+
+@supports (-webkit-touch-callout: none) {
+  #root,
+  .app {
+    height: -webkit-fill-available;
+  }
+}
+
+

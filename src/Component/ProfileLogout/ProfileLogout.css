@@ -1,0 +1,87 @@
+.logout-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+}
+
+.logout-content {
+  background-color: #202123;
+  border-radius: 8px;
+  padding: 24px;
+  width: 90%;
+  max-width: 320px;
+  text-align: center;
+}
+
+.logout-modal.light .logout-content {
+  background-color: #ffffff;
+}
+
+.logout-content h2 {
+  color: #ffffff;
+  font-size: 1.25rem;
+  margin: 0 0 16px 0;
+  font-weight: 600;
+}
+
+.logout-content p {
+  color: #8e8ea0;
+  font-size: 0.875rem;
+  margin: 0 0 24px 0;
+  line-height: 1.5;
+}
+
+.logout-modal.light .logout-content h2 {
+  color: #202123;
+}
+
+.logout-modal.light .logout-content p {
+  color: #6b6c7b;
+}
+
+.logout-button,
+.cancel-button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 4px;
+  border: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: background-color 0.2s;
+}
+
+.logout-button {
+  background-color: #ef4444;
+  color: white;
+}
+
+.logout-button:hover {
+  background-color: #dc2626;
+}
+
+.cancel-button {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.cancel-button:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.logout-modal.light .cancel-button {
+  background-color: rgba(0, 0, 0, 0.1);
+  color: #202123;
+}
+
+.logout-modal.light .cancel-button:hover {
+  background-color: rgba(0, 0, 0, 0.15);
+}
